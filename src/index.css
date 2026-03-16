@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Uber Input Styles */
+.uber-input {
+  @apply w-full px-4 py-3 bg-uber-gray-50 border-transparent border-2 focus:border-uber-black focus:outline-none transition-all duration-200;
+}
+
+.uber-btn-black {
+  @apply w-full bg-uber-black text-white py-3 px-6 font-medium hover:bg-zinc-800 transition-colors disabled:bg-zinc-400 active:scale-[0.98];
+}
+
+.uber-btn-white {
+  @apply w-full bg-white text-uber-black border border-uber-gray-100 py-3 px-6 font-medium hover:bg-uber-gray-50 transition-colors active:scale-[0.98];
+}
+
+.uber-card {
+  @apply bg-white border border-uber-gray-100 shadow-sm p-6;
+}
